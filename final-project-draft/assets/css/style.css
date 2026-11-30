@@ -194,7 +194,11 @@ article img {
     color: white;
 }
 
-
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid yellow;
+    outline-offset: 4px;
+}
 
 footer.primary{
 background-color:rgb(6, 55, 128);
@@ -203,6 +207,8 @@ color:#ffffff;
 text-align:center;
 text-shadow:2px 1px #000000; 
 }
+
+
 
 
 
@@ -229,6 +235,26 @@ text-shadow:2px 1px #000000;
         display: block;
         max-width: 100%;
         margin: 10px auto;
+    }
+
+        .game-gallery {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+
+    .game-gallery > div {
+        grid-column: auto;
+        grid-row: auto;
+        min-height: 200px;
+    }
+
+        #nba,
+    #gta,
+    #roblox,
+    #madden,
+    #ncaa {
+        grid-column: auto;
+        grid-row: auto;
     }
 
 }
