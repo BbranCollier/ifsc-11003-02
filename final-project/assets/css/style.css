@@ -1,0 +1,293 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(83, 150, 250);
+    color: white;
+    margin: 0;
+}
+
+h2{
+    font-size: 2.6rem;
+    border-left:7.5px solid rgb(48, 167, 237);
+    padding:5px 0 5px 10px;
+}
+#more-popular-games{
+    text-align: center;
+    border-left: none;
+}
+h3{
+    font-size: 2.1rem;
+    border-left:7.5px solid rgb(63, 240, 190);
+    padding:5px 0 5px 10px;
+}
+p{
+    font-size: 1.3rem;
+}
+article{
+    display:flow-root;
+    margin-bottom: 30px;
+    border-bottom: 4px double #ccc;
+}
+
+
+header.primary{
+    background-image:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url(https://images.openai.com/static-rsc-4/vZYZ4YRvYTOn1P8cy2dSddqvCfuAKC94RvT9xLYnwlA-ead6MoyGf6TJCZmBfMEfsl-31VM96UxKWbWdpsrGOrD86RTKbGh5llyLRfj4rvwd3X11_67G2EODrbSoVJa1zL2EAooGOtyfFF7RI5YLdAHqSu64gJn__arNb5BEUAgy6wg_IJgck94zYxbCciku?purpose=fullsize);
+     background-size: cover;
+    background-position: center;
+    width: 100%;
+    min-height: 250px;
+    text-align: center;
+    padding: 30px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+nav a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 180px;
+    height: 50px;
+
+    background-color: #222222;
+    color: white;
+    text-decoration: none;
+
+    border: 2px solid white;
+    border-radius: 8px;
+}
+
+nav a:hover {
+    background-color: #0066ff;
+    color: white;
+}
+
+
+caption {
+    font-size: 22px;
+    padding: 10px;
+    color: white;
+}
+table{
+ color:white;
+  background-color: #172635;
+  padding-bottom:40px;
+  margin-bottom:40px;
+  border-bottom: 4px double #ccc;
+  margin-top:40px;
+  border-top: 4px double #ccc;
+  width:100%;
+  border-collapse: collapse;
+}
+
+td {
+    background-color: #182a38;
+    color: white;
+    padding: 12px;
+    border: 1px solid white;
+}
+
+.game-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 250px 200px;
+    gap: 10px;
+    max-width: 1100px;
+    width: 90%;
+    margin: 30px auto;
+}
+
+#nba {
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 1;
+    grid-row-end: 2;
+}
+
+#gta {
+    grid-column-start: 3;
+    grid-column-end: 4;
+    grid-row-start: 1;
+    grid-row-end: 2;
+}
+
+#roblox {
+    grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 2;
+    grid-row-end: 3;
+}
+
+#madden {
+    grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 2;
+    grid-row-end: 3;
+}
+
+#ncaa {
+    grid-column-start: 3;
+    grid-column-end: 4;
+    grid-row-start: 2;
+    grid-row-end: 3;
+}
+
+.game-gallery div {
+    position: relative;
+    overflow: hidden;
+    border: 3px solid white;
+    border-radius: 10px;
+}
+
+.game-gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.game-gallery h2 {
+    position: absolute;
+    bottom: 5px;
+    left: 10px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 10px;
+}
+
+
+article img {
+    float: right;
+    width: 250px;
+    max-width: 100%;
+    height: 160px;
+    object-fit: cover;
+    margin-left: 20px;
+}
+
+
+#wufoo-z10u0tpp02ntvvn {
+    color: white;
+    text-align: center;
+    font-size: 18px;
+}
+
+.dark-mode {
+    background-color: #222;
+    color: white;
+}
+
+.dark-mode header,
+.dark-mode footer {
+    background-color: #111;
+    color: white;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid yellow;
+    outline-offset: 4px;
+}
+
+footer.primary{
+background-color:rgb(6, 55, 128);
+padding:5px;
+color:#ffffff;
+text-align:center;
+text-shadow:2px 1px #000000; 
+}
+
+.game-carousel {
+    width: 90%;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.game-carousel h2 {
+    margin-bottom: 30px;
+}
+
+.center {
+    width: 90%;
+    margin: auto;
+}
+
+.center img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    padding: 10px;
+}
+
+.center .slick-slide {
+    transform: scale(0.85);
+    transition: transform 0.3s ease;
+}
+
+.center .slick-center {
+    transform: scale(1);
+}
+
+.center .slick-slide img {
+    margin: auto;
+}
+
+
+
+
+@media screen and (max-width: 500px) {
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    nav a {
+        width: 150px;
+    }
+
+    main {
+        width: 100%;
+        padding: 10px;
+    }
+
+    article img {
+        float: none;
+        display: block;
+        max-width: 100%;
+        margin: 10px auto;
+    }
+
+        .game-gallery {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+
+    .game-gallery > div {
+        grid-column: auto;
+        grid-row: auto;
+        min-height: 200px;
+    }
+
+        #nba,
+    #gta,
+    #roblox,
+    #madden,
+    #ncaa {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+}
